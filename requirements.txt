@@ -1,0 +1,6 @@
+# Tic Tac Toe Oyunu için gerekli paketler
+# Bu proje sadece Python standart kütüphanelerini kullanıyor
+# Herhangi bir ek paket gerektirmiyor
+
+# Python sürümü: 3.6+
+# Gerekli modüller: json, random, time (Python standart kütüphanesi)
